@@ -4,7 +4,7 @@ Embedded sensor integration with **ROS 2 Humble**, **micro-ROS**, and **ESP32**.
 
 **Stack:** Arduino C++ · ESP32 · ROS 2 Humble · micro-ROS · DS18B20 · SX1278 · SX1262
 
-[Firmware](firmware/) · [Hardware guide](docs/hardware.md) · [Setup and wiring](docs/setup.md) · [Packet format](docs/packet-format.md) · [Implementation notes](docs/implementation-notes.md)
+[Firmware](firmware/) · [Hardware guide](docs/hardware.md) · [Setup and wiring](docs/setup.md) · [Packet format](docs/packet-format.md) · [Implementation notes](docs/implementation-notes.md) · [Bench observations](docs/bench-observations.md)
 
 ## Hardware at a glance
 
